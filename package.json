@@ -1,0 +1,22 @@
+{
+  "name": "kofi",
+  "private": true,
+  "packageManager": "pnpm@12.23.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "test": "turbo run test",
+    "test:db": "supabase test db"
+  },
+  "devDependencies": {
+    "supabase": "3.4.0",
+    "turbo": "2.11.13",
+    "typescript": "6.0.3",
+    "vitest": "5.1.2"
+  }
+}
